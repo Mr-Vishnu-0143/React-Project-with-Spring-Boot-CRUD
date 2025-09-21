@@ -1,0 +1,63 @@
+#body{
+    /* border: 2px solid black; */
+    width: 1000px;
+    height: 620px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: darkviolet;
+
+
+}
+::placeholder{
+    text-align: center;
+}
+.class{
+    border: 2px ;
+    width: 500px;
+    height:600px;
+
+    /* justify-content: space-between; */
+   
+
+
+}
+
+.cls{
+    border: 2px solid black;
+    height: 620px;
+    background-color: darkviolet;
+    display: flex;  
+    text-align: center;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: right;
+}
+#image{
+    width: 100px;
+    height: 150px;
+}
+.type{
+    border: 2px ;
+}
+
+#idcard{
+    top: 0;
+    background-color: red;
+}
+
+
+.footer{
+    width: 100%;
+   left: 0;
+   bottom: 0;
+   
+   background-color: red;
+   color: white;
+   justify-content: center;
+   text-align: center;
+   
+}
